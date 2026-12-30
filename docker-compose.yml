@@ -1,7 +1,7 @@
 version: '3.9'
 services:
   db:
-    image: mysql:8
+    image: mysql:26
     restart: on-failure
     ports:
       - "3306:3306"
